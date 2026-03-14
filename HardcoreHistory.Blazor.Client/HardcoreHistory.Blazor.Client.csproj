@@ -22,6 +22,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
     <Reference Include="HardcoreHistoryBlog.Shared">
       <HintPath>..\HardcoreHistoryBlog.Shared\bin\Debug\netstandard2.0\HardcoreHistoryBlog.Shared.dll</HintPath>
     </Reference>
